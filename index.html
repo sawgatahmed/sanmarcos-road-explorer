@@ -28,7 +28,7 @@ h1{font-size:clamp(30px,3.4vw,44px);line-height:1.05;letter-spacing:-.02em;margi
 .tally div{white-space:nowrap}
 .tally b{display:block;font-size:30px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums}
 .tally span{color:var(--ink2);font-size:15px}
-.main{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:22px;align-items:start}
+.main{display:grid;grid-template-columns:400px minmax(0,1fr);gap:22px;align-items:start}
 .mapcol{position:sticky;top:12px}
 .mapbox{position:relative;height:min(calc(100svh - 150px),900px);min-height:520px;border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:var(--bg);touch-action:none;cursor:grab}
 .mapbox.drag{cursor:grabbing}
@@ -41,7 +41,7 @@ h1{font-size:clamp(30px,3.4vw,44px);line-height:1.05;letter-spacing:-.02em;margi
 .legend em{color:var(--ink2);font-style:normal;margin-left:auto;padding-left:12px;font-variant-numeric:tabular-nums}
 .tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--rule);border-radius:5px;padding:6px 9px;font-size:15px;line-height:1.3;box-shadow:0 2px 8px rgba(0,0,0,.12);max-width:280px}
 .hint{position:absolute;left:10px;top:10px;color:var(--ink2);font-size:14px;background:color-mix(in srgb,var(--bg) 85%,transparent);padding:2px 6px;border-radius:4px}
-.panel{display:flex;flex-direction:column;gap:16px}
+.panel{order:-1;display:flex;flex-direction:column;gap:16px}
 .card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px 14px}
 .card h2{font-size:19px;margin:0 0 8px;font-weight:600;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .card h2 small{font-size:14px;color:var(--ink2);font-weight:400}
@@ -79,7 +79,7 @@ input[type=search]{width:100%;font:inherit;font-size:16px;padding:8px 10px;borde
 .legend h3{font-size:14px;font-weight:600;margin:6px 0 2px}
 .legend .dot{width:9px;height:9px;border-radius:50%;flex:none;margin:0 6px 0 7px}
 .load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--ink2)}
-@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.mapcol{position:static}.mapbox{height:62svh;min-height:380px}}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.mapcol{position:static}.panel{order:0}.mapbox{height:62svh;min-height:380px}}
 @media(max-width:600px){.tally b{font-size:24px}.mx .h{font-size:12px}.mx .cell{font-size:12px}.mx .cell b{font-size:14px}}
 </style>
 
